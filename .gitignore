@@ -1,0 +1,15 @@
+/raw_exports/
+/maze_images/
+/reference/
+/results/
+/brainrot_analysis/
+/maze_overlay_analysis/
+/review_outputs/
+*.xls
+*.xlsx
+*.csv
+*.csv.gz
+*.log
+__pycache__/
+.venv/
+.env*
